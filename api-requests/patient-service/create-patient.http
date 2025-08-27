@@ -1,0 +1,13 @@
+### GET request to create a patient
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "John DoeBilingq",
+  "email": "john.doe.billingq@example.com",
+  "address": "f124 Main Street",
+  "dateOfBirth": "1990-09-09",
+  "registeredDate": "2025-03-16"
+}
+
+###
